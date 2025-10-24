@@ -1,0 +1,24 @@
+{
+  "name": "parcial2_pw_sec02_c2_2025_00128023",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuanCarlos010/Parcial2_PW_SEC02_C2_2025_00128023.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JuanCarlos010/Parcial2_PW_SEC02_C2_2025_00128023/issues"
+  },
+  "homepage": "https://github.com/JuanCarlos010/Parcial2_PW_SEC02_C2_2025_00128023#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
